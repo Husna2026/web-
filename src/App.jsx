@@ -17,12 +17,12 @@ function App() {
     <>
     <button 
     onClick={openModel}
-    className='bg-amber-600 mt-10 ml-10 p-3 text-black rounded-lg cursor-pointer'>Show</button>
+    className='bg-amber-600 mt-10 ml-10 p-3 text-black rounded-lg cursor-pointer'>{isOpen && ( <h1>Hide</h1>)}{ !isOpen && ( <h1>Submit</h1>)}</button>
     {
       isOpen && (
         <Model /> 
       )
-    }
+    } 
     
     </>
     // <div>App
